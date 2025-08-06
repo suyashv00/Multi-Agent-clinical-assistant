@@ -1,0 +1,17 @@
+streamlit
+langgraph
+langchain
+langchain-community
+langchain-huggingface
+langchain-groq
+python-pptx
+pandas
+faiss-cpu
+sentence-transformers
+transformers
+torch
+pypdf
+tabulate
+hf_xet
+pymupdf
+frontend
